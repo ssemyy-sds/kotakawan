@@ -6,9 +6,6 @@
 
 <p>☁️ Hiburan Favoritmu, Dalam Satu Awan.</p>
 
-</div>
-
-### Hiburan Favoritmu, Dalam Satu Awan.
 ### Your Entertainment, All in One Cloud.
 
 **Streaming lebih mudah. Menonton lebih nyaman.**
