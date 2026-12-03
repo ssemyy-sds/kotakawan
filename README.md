@@ -1,6 +1,12 @@
 <div align="center">
 
-# ☁️ KotakAwan
+<img src="assets/kotakawan-logo.png" width="150" alt="KotakAwan Logo">
+
+<h1>KotakAwan</h1>
+
+<p>☁️ Hiburan Favoritmu, Dalam Satu Awan.</p>
+
+</div>
 
 ### Hiburan Favoritmu, Dalam Satu Awan.
 ### Your Entertainment, All in One Cloud.
