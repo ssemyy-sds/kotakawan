@@ -319,17 +319,7 @@ Official distribution:
 
 ---
 
-## ⚖️ Disclaimer
-
-KotakAwan is an independent application.
-
-Streaming content availability depends on the configured content provider and may vary over time.
-
-Users are responsible for ensuring their use of streaming services and content complies with applicable laws and content rights.
-
----
-
-## Credits & Acknowledgements
+## 🙏 Credits & Acknowledgements
 
 KotakAwan appreciates the open-source community and its contributions to the extension-based streaming ecosystem.
 
@@ -352,7 +342,7 @@ KotakAwan is an independent project and is not officially affiliated with CloudS
 
 ---
 
-## Disclaimer
+## ⚖️ Disclaimer
 
 **KotakAwan is a media player application, not a movie provider or content hosting service.**
 
