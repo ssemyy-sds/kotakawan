@@ -149,6 +149,48 @@ Dukungan sepenuhnya sukarela.
 
 ---
 
+# 🙏 Credits & Acknowledgements
+
+## 🇮🇩 Penghargaan dan Terima Kasih
+
+KotakAwan dikembangkan dengan apresiasi terhadap komunitas open-source yang telah berkontribusi pada ekosistem streaming berbasis ekstensi.
+
+Terima kasih khusus kepada:
+
+### ☁️ CloudStream
+**[recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)**
+
+Atas kontribusi dan pengembangan ekosistem media player berbasis ekstensi yang menjadi salah satu referensi teknis dalam pengembangan KotakAwan.
+
+### 🧩 Komunitas Repository CS3
+
+Terima kasih kepada seluruh developer dan kontributor repository serta plugin **CloudStream 3 (CS3)** yang telah berbagi karya, pengetahuan, dan inovasi kepada komunitas.
+
+Setiap repository dan plugin merupakan karya pengembangnya masing-masing.
+
+KotakAwan adalah proyek independen dan tidak berafiliasi secara resmi dengan CloudStream maupun pengembang repository pihak ketiga.
+
+---
+
+# ⚖️ Disclaimer
+
+## 🇮🇩 Penafian
+
+**KotakAwan adalah aplikasi pemutar media (media player), bukan penyedia atau layanan hosting konten film.**
+
+- KotakAwan tidak menyimpan atau meng-host file film, serial, maupun video pada server miliknya.
+- Konten dan informasi katalog yang ditampilkan dapat berasal dari layanan, provider, atau plugin pihak ketiga.
+- Ketersediaan dan kualitas konten bergantung pada sumber pihak ketiga.
+- Hak cipta atas film, serial, video, dan materi lainnya tetap menjadi milik pemegang hak masing-masing.
+- KotakAwan tidak mengklaim kepemilikan atas konten yang disediakan pihak ketiga.
+- Pengguna bertanggung jawab untuk mengakses konten sesuai hukum dan ketentuan hak cipta yang berlaku.
+
+KotakAwan tidak berafiliasi secara resmi dengan penyedia konten atau pengembang plugin pihak ketiga kecuali dinyatakan secara eksplisit.
+
+**KotakAwan menyediakan perangkat lunak pemutar media, bukan kepemilikan atau lisensi distribusi atas konten yang diputar.**
+
+---
+
 # 🇬🇧 English
 
 ## ☁️ Welcome to KotakAwan
@@ -284,6 +326,46 @@ KotakAwan is an independent application.
 Streaming content availability depends on the configured content provider and may vary over time.
 
 Users are responsible for ensuring their use of streaming services and content complies with applicable laws and content rights.
+
+---
+
+## Credits & Acknowledgements
+
+KotakAwan appreciates the open-source community and its contributions to the extension-based streaming ecosystem.
+
+Special thanks to:
+
+### ☁️ CloudStream
+**[recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)**
+
+For its contributions to the extension-based media player ecosystem and the technical inspiration it provides.
+
+### 🧩 CS3 Repository Community
+
+Special thanks to all developers and contributors maintaining **CloudStream 3 (CS3)** repositories and plugins.
+
+Their work, knowledge, and contributions are appreciated.
+
+Each repository and plugin remains the work of its respective developer.
+
+KotakAwan is an independent project and is not officially affiliated with CloudStream or third-party repository developers.
+
+---
+
+## Disclaimer
+
+**KotakAwan is a media player application, not a movie provider or content hosting service.**
+
+- KotakAwan does not store or host movies, TV series, or video files on its own servers.
+- Content and catalog information may be obtained through third-party services, providers, or plugins.
+- Content availability and playback quality depend on third-party sources.
+- All copyrights and intellectual property rights remain with their respective owners.
+- KotakAwan does not claim ownership of third-party content.
+- Users are responsible for accessing content in accordance with applicable laws and copyright regulations.
+
+KotakAwan is not officially affiliated with third-party content providers or plugin developers unless explicitly stated otherwise.
+
+**KotakAwan provides media playback software, not ownership or distribution rights to the content being played.**
 
 ---
 
