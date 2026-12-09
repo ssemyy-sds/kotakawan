@@ -14,7 +14,7 @@ A simple and comfortable streaming experience for Android.
 
 <br>
 
-![Version](https://img.shields.io/badge/Version-1.0.0-6366F1?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.1-6366F1?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Android TV](https://img.shields.io/badge/Android_TV-Supported-2563EB?style=for-the-badge)
 ![Release](https://img.shields.io/badge/Release-Stable-22C55E?style=for-the-badge)
@@ -23,7 +23,7 @@ A simple and comfortable streaming experience for Android.
 
 ### 📥 DOWNLOAD KOTAKAWAN
 
-[![Download APK](https://img.shields.io/badge/⬇_DOWNLOAD_APK-v1.0.0-6366F1?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
+[![Download APK](https://img.shields.io/badge/⬇_DOWNLOAD_APK-v1.0.1-6366F1?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
 
 **Gratis • Android Phone • Android TV**
 
@@ -96,13 +96,13 @@ Dukunganmu membantu pengembangan dan pemeliharaan aplikasi.
 | Sistem Operasi | Android 6.0 atau lebih baru |
 | Perangkat | Android Phone & Android TV |
 | Format | APK |
-| Versi Terbaru | v1.0.0 |
+| Versi Terbaru | v1.0.1 |
 | Biaya Aplikasi | Gratis |
 
 ### Cara Instalasi
 
 1. Buka halaman [Latest Release](../../releases/latest).
-2. Download file `KotakAwan-v1.0.0.apk`.
+2. Download file `KotakAwan-v1.0.1.apk`.
 3. Buka file APK pada perangkat Android.
 4. Jika diminta, izinkan instalasi aplikasi dari sumber tersebut.
 5. Selesaikan instalasi.
@@ -250,13 +250,13 @@ Contributions help support ongoing development and maintenance.
 | Operating System | Android 6.0 or newer |
 | Devices | Android Phone & Android TV |
 | Package Format | APK |
-| Latest Version | v1.0.0 |
+| Latest Version | v1.0.1 |
 | App Price | Free |
 
 ### Installation Guide
 
 1. Visit the [Latest Release](../../releases/latest) page.
-2. Download `KotakAwan-v1.0.0.apk`.
+2. Download `KotakAwan-v1.0.1.apk`.
 3. Open the APK on your Android device.
 4. Allow installation from the selected source if prompted.
 5. Complete the installation.
